@@ -1,2 +1,2 @@
-# DiligenceBridge
-DeligenceBridge AI for ScienceBridge Platform
+# Agent D Bridge
+AI for ScienceBridge Platform
