@@ -17,3 +17,8 @@ Thumbs.db
 # Editor settings
 .vscode/
 .idea/
+.env
+*.env
+venv/
+playwright-report/
+playwright/.cache/
